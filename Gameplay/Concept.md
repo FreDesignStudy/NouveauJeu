@@ -1,3 +1,28 @@
+# Title of the game 
+
+# How to kill
+
+
+
+History
+
+A long russian story
+
+
+
 Objectifs
-Histoire
-Personnage
+
+Feel free
+
+
+
+Characters
+
+Me
+
+Female
+
+
+
+
+
